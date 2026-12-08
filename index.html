@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Justice Academy — a Philippine criminology learning and board-exam review portal.">
+  <meta name="theme-color" content="#101b2b">
+  <title>Justice Academy | Criminology Learning Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Justice Academy home"><span class="brand-mark">⚖</span><span><b>JUSTICE</b><small>ACADEMY · PH</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#areas">Six Areas</a><a href="#review">Review Center</a><a href="#exam">Mock Board</a><a href="#references">References</a>
+    </nav>
+    <button class="outline-btn" id="themeToggle" type="button">☾ Theme</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> PHILIPPINE CRIMINAL JUSTICE EDUCATION</div>
+        <h1>Knowledge is the<br><em>foundation of justice.</em></h1>
+        <p>A structured learning hub for criminology students. Explore the six professional areas, build foundational knowledge, and prepare through practice quizzes and a mock board examination.</p>
+        <div class="hero-actions"><a class="gold-btn" href="#areas">Explore the six areas <span>→</span></a><a class="text-link" href="#exam">Take a practice exam ↗</a></div>
+        <div class="hero-note"><span class="seal">✦</span> LEARN WITH INTEGRITY · SERVE WITH PURPOSE</div>
+      </div>
+      <div class="hero-art" aria-label="Justice scales illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="scales">⚖</div><div class="art-caption"><b>THE RULE OF LAW</b><small>FAIRNESS · ACCOUNTABILITY · PUBLIC SERVICE</small></div>
+        <div class="hero-stat"><b>06</b><span>CORE PROFESSIONAL<br>LEARNING AREAS</span></div>
+      </div>
+    </section>
+
+    <section class="welcome-strip">
+      <div><span class="strip-icon">✧</span><p><b>Study with structure.</b> Definitions, context, key concepts, applications, and review prompts in one place.</p></div>
+      <div><span class="strip-icon">⌁</span><p><b>Practice with purpose.</b> Use the quiz and mock board as learning tools—not as a substitute for official review materials.</p></div>
+      <div><span class="strip-icon">◎</span><p><b>Respect due process.</b> Human rights, ethics, evidence integrity, and accountability guide every area.</p></div>
+    </section>
+
+    <section class="section" id="areas">
+      <div class="section-heading"><div><div class="eyebrow">THE PROFESSIONAL FOUNDATION</div><h2>The six areas of<br><em>criminology education</em></h2></div><p>Explore each field to understand its purpose, historical and legal context, major concepts, practical applications, and related sub-subjects.</p></div>
+      <div class="area-grid" id="areaGrid"></div>
+    </section>
+
+    <section class="study-section" id="review">
+      <div class="section-heading light-heading"><div><div class="eyebrow">KNOWLEDGE CHECK</div><h2>Review. Recall.<br><em>Reinforce.</em></h2></div><p>Short practice sets help you retrieve concepts and identify topics that need more study.</p></div>
+      <div class="review-layout">
+        <div class="review-card">
+          <div class="card-kicker">PRACTICE QUIZ</div><h3>Test your foundations</h3><p>Answer questions from across the six areas. Explanations are shown after you submit.</p>
+          <div class="quiz-meta"><span>✦ 10 questions</span><span>◷ Self-paced</span><span>✓ Instant feedback</span></div>
+          <button class="gold-btn" id="startQuiz">Start practice quiz →</button>
+        </div>
+        <div class="review-side"><div class="mini-icon">§</div><h3>Learn beyond memorization</h3><p>Connect definitions to Philippine institutions, legal safeguards, professional ethics, and real-world responsibilities.</p><a href="#references">Explore official references ↗</a></div>
+      </div>
+      <div class="quiz-panel hidden" id="quizPanel" aria-live="polite"></div>
+    </section>
+
+    <section class="section mock-section" id="exam">
+      <div class="section-heading"><div><div class="eyebrow">BOARD EXAM PREPARATION</div><h2>Mock board<br><em>examination</em></h2></div><p>A timed-style practice experience with mixed questions covering the six professional areas. This is an original study set, not an official PRC examination.</p></div>
+      <div class="mock-banner"><div><span class="card-kicker">PRACTICE SIMULATION</span><h3>Build exam confidence through deliberate practice.</h3><p>20 sample items · mixed coverage · score summary · review explanations</p></div><div class="mock-number">20<span>ITEMS</span></div><button class="gold-btn" id="startMock">Begin mock board →</button></div>
+      <div class="quiz-panel hidden" id="mockPanel" aria-live="polite"></div>
+    </section>
+
+    <section class="attendance-section" id="attendance">
+      <div class="attendance-copy"><div class="eyebrow">LEARNING COMMUNITY</div><h2>Welcome to the<br><em>record of learning.</em></h2><p>Enter your first and last name to record a site visit. Attendance is saved to the connected database when the site owner configures the included Supabase settings.</p><div class="privacy-note">🔒 Only your first and last name and visit timestamp are requested. Do not enter sensitive personal information.</div></div>
+      <form id="attendanceForm" class="attendance-form">
+        <div class="form-heading"><span>VISITOR ATTENDANCE</span><b>01 / CHECK IN</b></div>
+        <label for="firstName">First name</label><input id="firstName" name="firstName" autocomplete="given-name" maxlength="60" required placeholder="Enter your first name">
+        <label for="lastName">Last name</label><input id="lastName" name="lastName" autocomplete="family-name" maxlength="60" required placeholder="Enter your last name">
+        <button class="gold-btn full" type="submit">Record my visit →</button>
+        <p id="attendanceMessage" class="form-message" aria-live="polite">Attendance is submitted securely when database settings are configured.</p>
+      </form>
+    </section>
+
+    <section class="section references-section" id="references">
+      <div class="section-heading"><div><div class="eyebrow">CONTINUE YOUR STUDIES</div><h2>References &<br><em>further reading</em></h2></div><p>Start with Philippine laws and official curriculum guidance. Always check the latest issuances, amendments, and institutional materials.</p></div>
+      <div class="reference-list">
+        <a href="https://ched.gov.ph/wp-content/uploads/2018/05/CMO-No.-05-s.-2018-PSG-for-BS-Criminology.pdf" target="_blank" rel="noopener"><span>01</span><div><b>CHED Memorandum Order No. 05, Series of 2018</b><small>Policies, Standards and Guidelines for the BS Criminology Program</small></div><i>↗</i></a>
+        <a href="https://lawphil.net/statutes/repacts/ra2018/ra_11131_2018.html" target="_blank" rel="noopener"><span>02</span><div><b>Republic Act No. 11131</b><small>Philippine Criminology Profession Act of 2018</small></div><i>↗</i></a>
+        <a href="https://lawphil.net/" target="_blank" rel="noopener"><span>03</span><div><b>LawPhil Project</b><small>Philippine statutes, jurisprudence, and legal materials</small></div><i>↗</i></a>
+        <a href="https://www.prc.gov.ph/" target="_blank" rel="noopener"><span>04</span><div><b>Professional Regulation Commission</b><small>Licensure examination announcements and professional regulation</small></div><i>↗</i></a>
+        <a href="https://www.doj.gov.ph/" target="_blank" rel="noopener"><span>05</span><div><b>Department of Justice</b><small>Mandate and agencies involved in the administration of justice</small></div><i>↗</i></a>
+        <a href="https://openstat.psa.gov.ph/" target="_blank" rel="noopener"><span>06</span><div><b>Philippine Statistics Authority – OpenSTAT</b><small>Official statistical resources, including criminal justice indicators</small></div><i>↗</i></a>
+      </div>
+      <p class="disclaimer">Educational resource only. This website is not a law school, government agency, law-enforcement authority, or official PRC review provider. Legal rules change; consult current primary authorities and qualified instructors.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">⚖</span><span><b>JUSTICE</b><small>ACADEMY · PH</small></span></a>
+    <p>Learn the law. Understand the system. Uphold human dignity.</p>
+    <a class="creator-link" href="https://www.facebook.com/EUKENRUANO" target="_blank" rel="noopener">Developed by <b>@EUKENRUANO</b> ↗</a>
+    <small class="copyright">© <span id="year"></span> Justice Academy. Independent educational project.</small>
+  </footer>
+
+  <dialog id="areaDialog" class="area-dialog"><button class="dialog-close" id="closeDialog" aria-label="Close">×</button><div id="areaDetail"></div></dialog>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>
